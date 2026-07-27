@@ -1,7 +1,10 @@
 from django.shortcuts import render
-from django.http import HttpResponse
+from admissions.models import Admission
+
 def home(request):
-    return render(request,'home.html',{})
+    data = Admission.objects.all()
+    res= render(request, 'home.html', {'data': data})
+    return res
 def products(request):
     #return HttpResponse("<h1>Products function</h1>")
     return render(request,'products.html',{})

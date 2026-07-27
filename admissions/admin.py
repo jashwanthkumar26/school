@@ -5,3 +5,7 @@ class AdmissionAdmin(admin.ModelAdmin):
 
 admin.site.register(Admission,AdmissionAdmin)
 # Register your models here.
+
+
+
+
