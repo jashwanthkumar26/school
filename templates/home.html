@@ -1,4 +1,4 @@
- {% extends 'index.html' %}
+{% extends 'index.html' %}
  {% block title %}
  Home
 {% endblock title%}
@@ -29,6 +29,7 @@
     <table class="table">
   <thead>
     <tr>
+    <th scope="col">ID</th> 
       <th scope="col">studentname</th>
       <th scope="col">fathername</th>
       <th scope="col">age</th>
@@ -39,7 +40,8 @@
   <tbody>
   {% for rec in data %}
     <tr>
-      <th>{{rec.stu_name}}</th>
+      <td>{{rec.id}}</td>
+      <td>{{rec.stu_name}}</td>
       <td>{{rec.stu_fname}}</td>
       <td>{{rec.stu_age}}</td>
       <td>{{rec.stu_dob}}</td>
@@ -49,4 +51,5 @@
   </tbody>
 </table>
  </div>
+
 {% endblock content%}

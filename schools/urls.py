@@ -27,4 +27,5 @@ urlpatterns = [
     path('login/',login,name='login'),
     path('transport/',transport,name='transport'),
     path('profiles/',profiles,name='profiles'),
+    path('addmissionentry/',addentry,name='addentry')
 ]

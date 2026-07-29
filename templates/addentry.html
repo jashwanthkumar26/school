@@ -1,0 +1,197 @@
+{% extends 'index.html' %}
+
+
+
+{% block title %}
+
+Admission
+
+{% endblock title %}
+
+
+
+{% block content %}
+
+
+
+<div class="container mt-4">
+
+
+
+    <div class="card shadow-sm border-primary">
+
+        <div class="card-header bg-primary text-white">
+
+            <h3 class="text-center">Student Admission Form</h3>
+
+        </div>
+
+
+
+        <div class="card-body">
+
+
+
+            <!-- Display form errors -->
+
+            {% if add_form.errors %}
+
+            <div class="alert alert-danger">
+
+                {{ add_form.errors }}
+
+            </div>
+
+            {% endif %}
+
+
+
+            <form method="POST">
+
+                {% csrf_token %}
+
+
+
+                <table class="table table-bordered table-hover">
+
+
+
+                    <tr>
+
+                        <th width="30%">ID</th>
+
+                        <td>
+
+                            {{ add_form.id }}
+
+                            {{ add_form.id.errors }}
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <th>Student Name</th>
+
+                        <td>
+
+                            {{ add_form.stu_name }}
+
+                            {{ add_form.stu_name.errors }}
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <th>Father Name</th>
+
+                        <td>
+
+                            {{ add_form.stu_fname }}
+
+                            {{ add_form.stu_fname.errors }}
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <th>Age</th>
+
+                        <td>
+
+                            {{ add_form.stu_age }}
+
+                            {{ add_form.stu_age.errors }}
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <th>Date of Birth</th>
+
+                        <td>
+
+                            {{ add_form.stu_dob }}
+
+                            {{ add_form.stu_dob.errors }}
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <th>Email</th>
+
+                        <td>
+
+                            {{ add_form.stu_email }}
+
+                            {{ add_form.stu_email.errors }}
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td colspan="2" class="text-center">
+
+                            <button type="submit" class="btn btn-success px-5">
+
+                                Save
+
+                            </button>
+
+
+
+                            <button type="reset" class="btn btn-danger px-5">
+
+                                Reset
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+
+
+                </table>
+
+
+
+            </form>
+
+
+
+        </div>
+
+    </div>
+
+
+
+</div>
+
+
+
+{% endblock content %}
