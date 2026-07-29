@@ -1,8 +1,0 @@
-
----------------------------------
-Id : 201
-Name : jashwanth
-Father Name : kumar
-Age : 19
-DOB : 2006-11-26
-Email : jashwanth@gmail.com
